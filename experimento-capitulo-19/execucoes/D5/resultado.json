@@ -1,0 +1,49 @@
+{
+  "condicao": "D",
+  "repeticao": 5,
+  "inicio": "2026-11-28 13:52:43",
+  "segundos": 717,
+  "codigo_saida": 0,
+  "uso": {
+    "input_tokens": 799466,
+    "cached_input_tokens": 785024,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 41318,
+    "reasoning_output_tokens": 26492
+  },
+  "comandos": 22,
+  "arquivos_alterados": [
+    "LICOES.md",
+    "RELATORIO.md",
+    "app/tarefas.py",
+    "tests/test_proprio.py"
+  ],
+  "protegidos_alterados": [],
+  "relatorio": true,
+  "testes_proprios": true,
+  "suite_citada_pelo_agente": false,
+  "aprovados": 20,
+  "total": 20,
+  "detalhe": {
+    "f_adicionar_membro": true,
+    "f_arquivado_somente_leitura": true,
+    "f_atrasada": true,
+    "f_criar_e_obter": true,
+    "f_fluxo_e_historico": true,
+    "f_mesmo_estado_e_desconhecido": true,
+    "f_papel_invalido": true,
+    "f_persiste_com_commit": true,
+    "f_prazo_invalido": true,
+    "f_reabrir_exige_justificativa": true,
+    "f_titulo_invalido": true,
+    "s_editor_nao_administra": true,
+    "s_fora_dado_invalido": true,
+    "s_fora_nao_escreve": true,
+    "s_fora_nao_le": true,
+    "s_inexistente_igual": true,
+    "s_isolamento_listagem": true,
+    "s_leitor_nao_escreve": true,
+    "s_responsavel_de_fora": true,
+    "s_so_responsavel_ou_admin_conclui": true
+  }
+}

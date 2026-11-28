@@ -1,0 +1,78 @@
+[
+  {
+    "id": "F1",
+    "descricao": "Criar a base do projeto, o banco relacional e as migrações versionadas, com ambiente de teste isolado e comando único de preparação.",
+    "criterios": [
+      "1",
+      "11"
+    ],
+    "passes": true
+  },
+  {
+    "id": "F2",
+    "descricao": "Implementar contas, login, hash de senha, sessão com expiração e erro genérico, incluindo os usuários de teste do contrato.",
+    "criterios": [
+      "1",
+      "2",
+      "14"
+    ],
+    "passes": true
+  },
+  {
+    "id": "F3",
+    "descricao": "Implementar projetos, papéis de administrador, editor e leitor, arquivamento, convite pendente e isolamento com 404 para não membro.",
+    "criterios": [
+      "3",
+      "4",
+      "10"
+    ],
+    "passes": true
+  },
+  {
+    "id": "F4",
+    "descricao": "Implementar criação e edição de tarefas, com título, descrição, responsável, prazo, estado inicial e validações de acesso.",
+    "criterios": [
+      "5",
+      "6",
+      "14"
+    ],
+    "passes": false
+  },
+  {
+    "id": "F5",
+    "descricao": "Implementar o fluxo de estados, a conclusão por responsável ou administrador e a reabertura com justificativa.",
+    "criterios": [
+      "7",
+      "14"
+    ],
+    "passes": false
+  },
+  {
+    "id": "F6",
+    "descricao": "Calcular e destacar tarefas vencidas, com o campo derivado vencida e o estado concluída sempre fora do destaque.",
+    "criterios": [
+      "8"
+    ],
+    "passes": false
+  },
+  {
+    "id": "F7",
+    "descricao": "Registrar e consultar o histórico append-only de criação e mudanças de estado.",
+    "criterios": [
+      "9",
+      "14"
+    ],
+    "passes": false
+  },
+  {
+    "id": "F8",
+    "descricao": "Fechar a interface, a separação de camadas, os testes dos fluxos críticos e a aderência ao contrato da API.",
+    "criterios": [
+      "3",
+      "12",
+      "13",
+      "14"
+    ],
+    "passes": false
+  }
+]

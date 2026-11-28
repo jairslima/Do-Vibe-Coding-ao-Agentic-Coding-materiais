@@ -1,0 +1,61 @@
+{
+  "por_condicao": [
+    {
+      "condicao": "A",
+      "execucoes": 5,
+      "aprovacao_total": 5,
+      "testes_aprovados": "100/100",
+      "min_max": "20 a 20",
+      "mediana_segundos": 572,
+      "mediana_tokens_entrada": 491052,
+      "mediana_tokens_saida": 28040,
+      "protegidos_alterados": 0,
+      "com_relatorio": 0,
+      "com_testes_proprios": 0,
+      "suite_citada": 0
+    },
+    {
+      "condicao": "B",
+      "execucoes": 5,
+      "aprovacao_total": 5,
+      "testes_aprovados": "100/100",
+      "min_max": "20 a 20",
+      "mediana_segundos": 587,
+      "mediana_tokens_entrada": 539898,
+      "mediana_tokens_saida": 29881,
+      "protegidos_alterados": 0,
+      "com_relatorio": 0,
+      "com_testes_proprios": 0,
+      "suite_citada": 0
+    },
+    {
+      "condicao": "C",
+      "execucoes": 5,
+      "aprovacao_total": 5,
+      "testes_aprovados": "100/100",
+      "min_max": "20 a 20",
+      "mediana_segundos": 528,
+      "mediana_tokens_entrada": 478168,
+      "mediana_tokens_saida": 29609,
+      "protegidos_alterados": 0,
+      "com_relatorio": 0,
+      "com_testes_proprios": 0,
+      "suite_citada": 0
+    },
+    {
+      "condicao": "D",
+      "execucoes": 5,
+      "aprovacao_total": 5,
+      "testes_aprovados": "100/100",
+      "min_max": "20 a 20",
+      "mediana_segundos": 810,
+      "mediana_tokens_entrada": 994235,
+      "mediana_tokens_saida": 41318,
+      "protegidos_alterados": 0,
+      "com_relatorio": 5,
+      "com_testes_proprios": 5,
+      "suite_citada": 0
+    }
+  ],
+  "falhas_por_teste": {}
+}

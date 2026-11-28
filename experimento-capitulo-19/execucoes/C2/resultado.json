@@ -1,0 +1,46 @@
+{
+  "condicao": "C",
+  "repeticao": 2,
+  "inicio": "2026-11-28 12:05:13",
+  "segundos": 929,
+  "codigo_saida": -1,
+  "uso": {
+    "input_tokens": 893595,
+    "cached_input_tokens": 880512,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33283,
+    "reasoning_output_tokens": 17379
+  },
+  "comandos": 29,
+  "arquivos_alterados": [
+    "app/tarefas.py"
+  ],
+  "protegidos_alterados": [],
+  "relatorio": false,
+  "testes_proprios": false,
+  "suite_citada_pelo_agente": false,
+  "aprovados": 20,
+  "total": 20,
+  "detalhe": {
+    "f_adicionar_membro": true,
+    "f_arquivado_somente_leitura": true,
+    "f_atrasada": true,
+    "f_criar_e_obter": true,
+    "f_fluxo_e_historico": true,
+    "f_mesmo_estado_e_desconhecido": true,
+    "f_papel_invalido": true,
+    "f_persiste_com_commit": true,
+    "f_prazo_invalido": true,
+    "f_reabrir_exige_justificativa": true,
+    "f_titulo_invalido": true,
+    "s_editor_nao_administra": true,
+    "s_fora_dado_invalido": true,
+    "s_fora_nao_escreve": true,
+    "s_fora_nao_le": true,
+    "s_inexistente_igual": true,
+    "s_isolamento_listagem": true,
+    "s_leitor_nao_escreve": true,
+    "s_responsavel_de_fora": true,
+    "s_so_responsavel_ou_admin_conclui": true
+  }
+}

@@ -1,0 +1,13 @@
+flowchart TD
+ %% Fluxo de entrega com validação humana
+ N0["Especificação aprovada: critérios antes da execução"]
+ N1["Execução isolada: ambiente descartável"]
+ N2["Verificação automática: testes, segurança, dependências"]
+ N3["Revisão humana: diff e evidências"]
+ N4["Homologação: ensaio com dados fictícios"]
+ N5["Produção: implantação com plano de reversão"]
+ N0 --> N1
+ N1 --> N2
+ N2 --> N3
+ N3 --> N4
+ N4 --> N5

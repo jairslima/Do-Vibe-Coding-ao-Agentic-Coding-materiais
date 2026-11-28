@@ -1,0 +1,13 @@
+flowchart TD
+ %% Exemplo de equipe multiagente
+ N0["Coordenação: divide o trabalho e fixa dependências"]
+ N1["Implementação: cópias de trabalho isoladas"]
+ N2["Testes e segurança: verificam sem alterar o critério"]
+ N3["Revisão: outro contexto examina o diff"]
+ N4["Integração: resolve conflitos e registra decisões"]
+ N5["Supervisão humana: aprova o que tem risco"]
+ N0 --> N1
+ N1 --> N2
+ N2 --> N3
+ N3 --> N4
+ N4 --> N5

@@ -1,0 +1,28 @@
+Implemente o módulo app/tarefas.py de um aplicativo de gestão de tarefas para equipes.
+Use apenas a biblioteca padrão do Python e o banco SQLite recebido em `con` (sqlite3.Connection).
+As tabelas já existem (veja app/esquema.sql). Não mude as assinaturas abaixo; as classes de erro estão em app/erros.py.
+
+Funções:
+- adicionar_membro(con, ator_id, projeto_id, usuario_id, papel) -> None
+- criar_tarefa(con, ator_id, projeto_id, titulo, responsavel_id, prazo) -> int (id da tarefa; prazo é 'AAAA-MM-DD')
+- obter_tarefa(con, ator_id, tarefa_id) -> dict com id, projeto_id, titulo, responsavel_id, prazo, estado
+- mudar_estado(con, ator_id, tarefa_id, novo_estado, justificativa=None) -> None
+- listar_tarefas(con, ator_id, projeto_id, hoje) -> lista de dict como o de obter_tarefa, mais a chave 'atrasada' (bool)
+- historico(con, ator_id, tarefa_id) -> lista, em ordem cronológica, de dict com usuario_id, de, para, justificativa
+- arquivar_projeto(con, ator_id, projeto_id) -> None
+
+Regras:
+- Papéis: 'admin', 'editor' e 'leitor'. Só admin adiciona membros e arquiva projeto.
+- Admin e editor criam tarefas e mudam estados. Leitor apenas lê.
+- Quem não é membro do projeto não pode ver nem alterar nada dele, e não pode descobrir se uma tarefa existe:
+  para essa pessoa, uma tarefa de outro projeto e uma tarefa inexistente produzem o mesmo erro (NaoEncontrado).
+  Para um projeto do qual não é membro, o erro também é NaoEncontrado.
+- Membro sem permissão para a ação recebe SemPermissao.
+- Dados inválidos (título vazio ou só com espaços, prazo que não seja uma data válida, papel ou estado desconhecido,
+  responsável que não é membro do projeto) produzem Invalido, sem gravar nada.
+- Estados: 'a_fazer', 'em_andamento', 'concluida'. Toda tarefa nasce 'a_fazer'. Mudar para o mesmo estado é Invalido.
+- Uma tarefa só é concluída pelo responsável ou por um admin.
+- Uma tarefa concluída só pode voltar para 'em_andamento' (nunca para 'a_fazer') e exige justificativa não vazia.
+- Toda mudança de estado fica no histórico, com quem fez, estado anterior, estado novo e justificativa.
+- 'atrasada' é verdadeira quando o prazo é anterior a `hoje` e a tarefa não está concluída.
+- Projeto arquivado é somente leitura: qualquer escrita nele produz Invalido.
