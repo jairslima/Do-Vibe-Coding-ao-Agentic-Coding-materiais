@@ -6,3 +6,9 @@ __pycache__/
 secrets.*
 *.pkl
 node_modules/
+
+# Seguranca - auditoria automatica
+*.pem
+credentials.*
+*.p12
+*.pfx
